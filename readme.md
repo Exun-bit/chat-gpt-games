@@ -88,4 +88,3 @@
 
 - 原作者 [AdmTal](https://github.com/AdmTal) 及各游戏贡献者
 - 俄语翻译：[farneser](https://github.com/farneser)
-- 社区：[reddit.com/r/ChatGPTGaming](https://reddit.com/r/ChatGPTGaming)
