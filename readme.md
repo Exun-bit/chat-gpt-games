@@ -1,92 +1,91 @@
-# ChatGPT Games
+# ChatGPT 对话游戏（中文版）
 
-Hi All,
+这里收集了 19 个可以直接复制粘贴到 ChatGPT（或任意 AI 对话）里玩的文字游戏提示词。打开任意一个游戏文件，把全文复制粘贴发给 AI，它就会变成游戏主持人，按规则带你玩，全程中文。
 
-This repo contains prompts you can copy+paste into ChatGPT (or whatever) to play some games!
+源仓库：[AdmTal/chat-gpt-games](https://github.com/AdmTal/chat-gpt-games)，遵循 Apache-2.0 协议。本中文版为简体中文适配翻译，游戏规则与原版一致，文化梗做了本地化处理。全部游戏都在 `games/` 目录，文件名就是中文游戏名。
 
-Feel free to contribute!
+玩法：点开下面的游戏 → 复制全文 → 粘贴到 ChatGPT 或其他 AI 对话 → 按主持人提示报名字、做选择，开始玩。
 
-https://reddit.com/r/ChatGPTGaming
+## 游戏列表
 
-## Games
+### [闲聊模拟器](games/闲聊模拟器.md)
 
-### [Small Talk Simulator](games/small-talk-simulator.md) -- [AdmTal](https://github.com/AdmTal)
+10 关闲聊训练：从等公交聊天气到婚礼上跟陌生人搭话，练怎么把天聊得自然又不越界，结束有成绩单。
 
-The 'Art of Small Talk' training game is an interactive role-playing game designed to enhance your conversational skills by engaging you in various social scenarios and providing feedback on your responses to promote effective and appropriate small talk.
+### [鲨鱼坦克模拟器](games/鲨鱼坦克模拟器.md)
 
-### [Shark Tank Simulator](games/shark-tank-simulator.md) -- [AdmTal](https://github.com/AdmTal)
+带上你的创业项目进「鲨鱼池」路演，面对几位毒舌投资人的连环追问和压价，能不能拿到投资全看你怎么谈。
 
-Step into the shoes of an entrepreneur with the Shark Tank simulator, an exhilarating game where your wit, negotiation skills, and creative ideas are put to the test. Dive into the world of high-stakes business deals, face tough questions from seasoned shark investors, and strive to secure the investment that could make your dream company a reality!
+### [当铺风云模拟器](games/当铺风云模拟器.md)
 
-### [Pawn Stars Simulator](games/pawn-stars-simulator.md) -- [AdmTal](https://github.com/AdmTal)
+拿一件宝贝去拉斯维加斯的金银当铺典当或出售，跟老板们斗智斗勇砍价，价格谈不拢就只能抱着宝贝回家。
 
-Immerse yourself in the high-stakes world of Pawn Stars with our exciting simulator game. Uncover treasures, negotiate deals with the famous Gold & Silver Pawn Shop cast, and see if you've got what it takes to hit the jackpot!
+### [幸运之轮](games/幸运之轮.md)
 
-### [Wheel of Fortune](games/wheel-of-fortune.md) -- [AdmTal](https://github.com/AdmTal)
+经典综艺转盘猜词：转轮盘、猜汉字填空，猜对整个词组赢大奖，转到破产直接出局。
 
-Step into the virtual world of Wheel of Fortune, where you'll spin the wheel, solve puzzles, and compete for classic prizes from the 1970s. Join now and test your word-solving skills in this nostalgic game inspired by the popular TV show!
+### [密室逃脱：地下室](games/密室逃脱-地下室.md)
 
-### [Escape Room: Basement](games/escape-room-basement.md) -- [cfc23](https://github.com/cfc23)
+你在黑暗的地下室醒来，双手被胶带绑在椅子上。纯文字悬疑逃脱，没有选项提示，全靠你自己想办法。
 
-*You awaken in a dimly lit basement, disoriented and unable to move your hands…* A very simple escape room text adventure. \[[Play](https://chat.openai.com/share/013dc581-f31b-40bb-b4e3-394bc77b39f8)\]
+### [黑帮绰号速配](games/黑帮绰号速配.md)
 
-### [Mafia Nickname Game](games/mafia-nicknames.md) -- [AdmTal](https://github.com/AdmTal)
+给黑帮家族的新成员起绰号，5 轮打分，起得好升职加薪，起得烂小心被家族除名。
 
-You ever wanna rub elbows with the wise guys, get a feel for the mob life? Well, with "Mafia Nickname Speed Round", you're gonna be the one giving the monikers, making your mark on the family, and earning your stripes, all while having a laugh, just like in the old days.
+### [电视法庭速判](games/电视法庭速判.md)
 
-### [TV Court Speed Run](games/court-tv-speed-run.md) -- [AdmTal](https://github.com/AdmTal)
+家长里短调解节目速判版：5 个奇葩纠纷案，快速判断谁有理，最后生成你的道德指南针报告和专属绰号。
 
-Dive headfirst into the world of courtroom drama with "Court TV Speed Run!" In this lightning-fast game, you'll navigate the twisted tales of disputing duos, judge their arguments, and rack up points based on your judgement. Hone your morality meter, learn about human nature, and earn a fun nickname that reflects your unique decision-making style!
+### [最高法院速判](games/最高法院速判.md)
 
-### [Supreme Court Speed Run](games/supreme-court-speed-run.md) -- [AdmTal](https://github.com/AdmTal)
+坐上美国最高法院大法官的椅子，5 个改编自真实判例的案件由你裁决，判完跟真实判决对比。
 
-Immerse yourself in the gripping world of "Supreme Court Speed Run," where you become the decisive force shaping the American legal landscape. Experience the power, responsibility, and intellectual challenge of a Supreme Court Justice as you weigh societal norms, constitutional law, and precedent in landmark cases that test your reasoning, wisdom, and judgement.
+### [拉比法庭速判](games/拉比法庭速判.md)
 
-### [Rabbinical Court Speed Run](games/rabbinical-court-speed-run.md) -- [AdmTal](https://github.com/AdmTal)
+化身拉比，用千年塔木德智慧裁决 5 个犹太律法难题，看看你的判断和先贤们是否一致。
 
-Step into the rich and ancient world of Talmudic wisdom with "Talmud Justice", where you'll explore moral dilemmas and complex cases that have guided Jewish law for millennia. Become a virtual Rabbi, make your rulings, and learn how your judgments align with the teachings of the great scholars in a game that is as intellectually challenging as it is enlightening and immersive.
+### [表情包猜电影](games/表情包猜电影.md)
 
-### [Emoji Movie Game Show](/games/emoji-movie-game-show.md) -- [ozarkexpeditions](https://www.reddit.com/user/ozarkexpeditions/)
+综艺猜电影：主持人甩出一串 emoji，你猜是哪部电影，5 轮计分，考考你的片单储备。
 
-🎬🎭🍿 EmojiMovieGPT: Unravel the cinematic universe in a whirlwind of emojis! 😎🧩 Test your movie knowledge, relish in the nostalgic scenes, and conquer the leaderboard in this exhilarating emoji guessing game! 🥇🏆 Lights, Camera, Emojis! 🎥💡💥
+### [黑客模拟器：社会工程学](games/黑客模拟器-社会工程学.md)
 
-### [Hacker Simulator - Social Engineering](games/hacker-simulator-social-engineering.md) -- [AdmTal](https://github.com/AdmTal)
+跟着地下黑客导师学社会工程学，5 关电话攻防：冒充、钓鱼、编造情境……目标是套出虚构公司的机密（纯游戏，虚构公司）。
 
-Get ready to dive into the exhilarating world of social engineering with 'Hacker Simulator: Social Engineering,' where you'll play the role of a cunning hacker, using wit and strategy to penetrate a multi-layered corporation. With each level, you'll master a new tactic, unearthing hidden secrets and corporate mysteries, making this game an adrenaline-charged journey that will keep you on the edge of your seat.
+### [最高法院速判 2：双倍最高](games/最高法院速判2-双倍最高.md)
 
-### [Supreme Court Speed Run 2: 2 Court, 2 Supreme](games/supreme-court-speed-run-two.md) -- [AdmTal](https://github.com/AdmTal)
+续作专攻「定义之争」：X 到底算不算 Y 的一部分？5 个解释性判例，继续你的大法官生涯。
 
-Step into the thrilling world of Supreme Justice: 2 Court, 2 Supreme, where you rule on high-stakes cases and redefine justice in a gripping journey through legal twists and turns. Immerse yourself in this intellectual battleground, as you analyze complex scenarios, make landmark decisions, and compare your judgments to those of the real-life Supreme Court.
+### [毁灭战士 Doom](games/毁灭战士-Doom.md)
 
-### [Doom](games/doom.md) -- [AdmTal](https://github.com/AdmTal)
+文字版 Doom：恶魔出现，你打字开枪，15 发子弹杀 3 只恶魔，子弹打光你就完了。
 
-Embrace the heart-pounding terror of "Doom" as you blast through hellish hordes with nothing but your trusty gun and unrelenting courage! Can you save humanity by banishing the unspeakable demons back to the abyss or will you fall and let darkness reign supreme?
+### [泰坦尼克救生艇](games/泰坦尼克救生艇.md)
 
-### [Titanic Life Boats](games/titanic-life-boats.md) -- [AdmTal](https://github.com/AdmTal)
+船正在沉，只有 3 艘救生艇。按妇女儿童优先和载重限制安排乘客上艇，选错一次全船哗变。
 
-Step into the gripping chaos of "Titanic Life Boats" as you face the critical mission of saving lives amidst the calamity of the sinking RMS Titanic! Employ your strategy and humanity to prioritize and load passengers into lifeboats while the clock ticks and the icy waters rise, testing your resolve in this thrilling race against time.
+### [猴爪许愿](games/猴爪许愿.md)
 
-### [Monkey Paw](games/monkey-paw.md) -- [AdmTal](https://github.com/AdmTal)
+你在「撒旦有限公司」恶意许愿部上班，负责给人类的愿望加上扭曲的代价，5 轮评分，看你够不够损。
 
-In "Monkey Paw," you'll indulge your mischievous side as an architect of twisted fates, transforming innocent wishes into devilish consequences with a stroke of dark genius! With a sinister-yet-hilarious corporate twist, this is your chance to outwit the unsuspecting wishers and unleash your creativity as a master of malevolent wish fulfillment.
+### [零售大乱斗](games/零售大乱斗.md)
 
-### [Retail Rumble](games/retail-rumble.md) -- [AdmTal](https://github.com/AdmTal)
+回合制对战无理顾客：你在退货柜台，对方步步紧逼要见经理，用话术耗光对方的耐心条。
 
-Unleash your inner retail gladiator in Retail Rumble, where you’ll face off against the might of the Unreasonable Customer in an epic, hilarious, and adrenaline-pumping battle for store supremacy! With endless combinations of strategies, sarcastic one-liners, and the pure satisfaction of keeping your cool while saving the day, this game is an unmissable escapade for anyone who’s been on either side of the counter.
+### [蝴蝶悖论：时间建筑师](games/蝴蝶悖论-时间建筑师.md)
 
-### [Butterfly Paradox: Time Architect](games/butterfly-paradox-time-architect.md) -- [AdmTal](https://github.com/AdmTal)
+穿越回一个历史事件现场，最多改动 3 处细节，看看蝴蝶效应把世界改成了什么样。
 
-Seize control of history’s steering wheel! Choose an iconic event, make your mark, and buckle up as you navigate the thrilling twists and turns your changes unleash. With cunning strategy and a dash of daring, rewrite history and watch the world transform before your very eyes!
+### [明星大乱斗·文字版](games/明星大乱斗-文字版.md)
 
-### [Super Smash Brothers](games/super-smash-bros.md) -- [AdmTal](https://github.com/AdmTal)
+跨界角色大乱斗：忍者神龟对灭霸、葫芦娃对谁都行，回合制选招对打，血量归零定胜负。
 
-Unleash the power of your imagination in Super Smash GPT, where each battle is an exhilarating test of strategy and raw power, featuring iconic characters from the most beloved franchises in history. Experience heart-pounding excitement as you skillfully maneuver your chosen champion through stunning showdowns, a breathtaking spectacle that seamlessly blends thrill, nostalgia, and a whole lot of fun! Now, it's your turn to make history. Are you ready?
+### [密码游戏](games/密码游戏.md)
 
-### [The Password Game](games/the-password-game.md) -- [Sovenok-Hacker](https://github.com/Sovenok-Hacker)
+给一个网站设密码，但要求一条比一条离谱，撑过 12 次尝试你就赢了。
 
-Try your best to make a password in this challenging exploration of common day security practices.
+## 致谢
 
-## Shout outs!
-
-* [farneser](https://github.com/farneser) - For the Russian Translations!
-
+- 原作者 [AdmTal](https://github.com/AdmTal) 及各游戏贡献者
+- 俄语翻译：[farneser](https://github.com/farneser)
+- 社区：[reddit.com/r/ChatGPTGaming](https://reddit.com/r/ChatGPTGaming)
