@@ -83,8 +83,3 @@
 ### [密码游戏](games/密码游戏.md)
 
 给一个网站设密码，但要求一条比一条离谱，撑过 12 次尝试你就赢了。
-
-## 致谢
-
-- 原作者 [AdmTal](https://github.com/AdmTal) 及各游戏贡献者
-- 俄语翻译：[farneser](https://github.com/farneser)
